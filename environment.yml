@@ -46,6 +46,7 @@ dependencies:
   - passagemath-plot
   - passagemath-polyhedra
   - passagemath-ppl
+  - passagemath-primesieve-primecount
   - passagemath-rankwidth
   - passagemath-qepcad
   - passagemath-repl
