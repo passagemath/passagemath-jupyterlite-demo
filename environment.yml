@@ -7,6 +7,7 @@ dependencies:
   - ipycanvas
   - cocoa5
   - ecl  # superseded by fricas0-ecl, per https://github.com/emscripten-forge/recipes/issues/6017#issuecomment-5083996289
+  - fpylll
   # - fricas0-ecl
   - frobby
   - lrcalc-python
