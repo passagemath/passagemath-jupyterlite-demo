@@ -15,7 +15,7 @@ dependencies:
   - networkx
   # - normaliz-static
   - numpy
-  - pari-static
+  # - pari-static
   - python-igraph
   - pyscipopt
   - scipy
