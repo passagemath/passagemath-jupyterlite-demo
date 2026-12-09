@@ -13,13 +13,13 @@ dependencies:
   - lrcalc-python
   - nauty-static
   - networkx
-  - normaliz-static
+  # - normaliz-static
   - numpy
   - pari-static
   - python-igraph
   - pyscipopt
   - scipy
-  - singular
+  # - singular
   # - jupyter-kernel-singular  # has unsatisfiable dep pysingular
   - passagemath-bliss
   - passagemath-categories
