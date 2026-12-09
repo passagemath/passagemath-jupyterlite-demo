@@ -39,6 +39,7 @@ dependencies:
   - passagemath-lcalc
   - passagemath-linbox
   - passagemath-m4ri-m4rie
+  - passagemath-mathilda
   - passagemath-modules
   - passagemath-nauty
   - passagemath-ntl
