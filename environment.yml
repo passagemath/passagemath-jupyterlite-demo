@@ -16,6 +16,7 @@ dependencies:
   # - normaliz-static
   - numpy
   # - pari-static
+  - pynormaliz
   - python-igraph
   - pyscipopt
   - scipy
