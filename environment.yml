@@ -32,8 +32,10 @@ dependencies:
   - passagemath-eclib
   - passagemath-environment
   - passagemath-flint
+  - passagemath-gap
   - passagemath-glpk
   - passagemath-graphs
+  - passagemath-groups
   - passagemath-gsl
   - passagemath-highs
   - passagemath-iml
