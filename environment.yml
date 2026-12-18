@@ -32,10 +32,10 @@ dependencies:
   - passagemath-eclib
   - passagemath-environment
   - passagemath-flint
-  - passagemath-gap
+  # - passagemath-gap  # Waiting for redo of https://github.com/emscripten-forge/recipes/pull/6016
   - passagemath-glpk
   - passagemath-graphs
-  - passagemath-groups
+  # - passagemath-groups
   - passagemath-gsl
   - passagemath-highs
   - passagemath-iml
