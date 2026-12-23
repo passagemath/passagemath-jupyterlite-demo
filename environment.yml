@@ -10,6 +10,7 @@ dependencies:
   - fpylll
   # - fricas0-ecl
   - frobby
+  - grobx-sage
   - lrcalc-python
   - nauty-static
   - networkx
@@ -38,6 +39,7 @@ dependencies:
   # - passagemath-groups
   - passagemath-gsl
   - passagemath-highs
+  - passagemath-homfly
   - passagemath-iml
   - passagemath-lcalc
   - passagemath-linbox
