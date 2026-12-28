@@ -49,7 +49,7 @@ dependencies:
   - passagemath-m4ri-m4rie
   - passagemath-mathilda
   - passagemath-modules
-  - passagemath-nauty
+  # - passagemath-nauty
   - passagemath-ntl
   - passagemath-objects
   - passagemath-planarity
@@ -58,13 +58,13 @@ dependencies:
   - passagemath-ppl
   - passagemath-primesieve-primecount
   - passagemath-rankwidth
-  - passagemath-qepcad
+  # - passagemath-qepcad
   - passagemath-repl
   - passagemath-sirocco
   - passagemath-symbolics
   - passagemath-sympow
   - passagemath-tdlib
-  - passagemath-topcom
+  # - passagemath-topcom
   # computop:
   # - cypari
   # - fxrays
