@@ -6,6 +6,7 @@ dependencies:
   - xeus-python
   - ipycanvas
   # - cocoa5
+  - cvxopt
   # - ecl  # superseded by fricas0-ecl, per https://github.com/emscripten-forge/recipes/issues/6017#issuecomment-5083996289
   - fpylll
   # - fricas0-ecl
@@ -24,6 +25,7 @@ dependencies:
   # - singular
   # - jupyter-kernel-singular  # has unsatisfiable dep pysingular
   - passagemath-bliss
+  - passagemath-brial
   - passagemath-categories
   - passagemath-cddlib
   - passagemath-cliquer
@@ -42,6 +44,7 @@ dependencies:
   - passagemath-homfly
   - passagemath-iml
   - passagemath-lcalc
+  - passagemath-libecm
   - passagemath-linbox
   - passagemath-m4ri-m4rie
   - passagemath-mathilda
