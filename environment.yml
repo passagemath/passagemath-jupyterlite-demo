@@ -10,10 +10,10 @@ dependencies:
   # - ecl  # superseded by fricas0-ecl, per https://github.com/emscripten-forge/recipes/issues/6017#issuecomment-5083996289
   - fpylll
   # - fricas0-ecl
-  - frobby
+  # - frobby
   - grobx-sage
   - lrcalc-python
-  - nauty-static
+  # - nauty-static
   - networkx
   # - normaliz-static
   - numpy
@@ -66,11 +66,11 @@ dependencies:
   - passagemath-tdlib
   - passagemath-topcom
   # computop:
-  - cypari
-  - fxrays
-  - knot-floer-homology
-  - low-index
-  - plink
-  # - snappy-computop
-  - snappy-manifolds
-  - spherogram
+  # - cypari
+  # - fxrays
+  # - knot-floer-homology
+  # - low-index
+  # - plink
+  # # - snappy-computop
+  # - snappy-manifolds
+  # - spherogram
