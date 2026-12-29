@@ -27,6 +27,10 @@ jobs:
           environment-file: .github/build-environment.yml
           cache-environment: true
 
+      - name: Install JupyterLab extension to open notebooks from URLs
+        shell: bash -l {0}
+        run: pip install jupyterlab-open-url-parameter
+
       - name: Build the JupyterLite site
         shell: bash -l {0}
         run: |
