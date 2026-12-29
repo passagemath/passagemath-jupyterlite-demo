@@ -52,7 +52,7 @@ dependencies:
   # - passagemath-nauty
   - passagemath-ntl
   - passagemath-objects
-  - passagemath-pari
+  # - passagemath-pari  # Need shared library build, otherwise crashes
   - passagemath-planarity
   - passagemath-plot
   - passagemath-polyhedra
