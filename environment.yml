@@ -52,6 +52,7 @@ dependencies:
   # - passagemath-nauty
   - passagemath-ntl
   - passagemath-objects
+  - passagemath-pari
   - passagemath-planarity
   - passagemath-plot
   - passagemath-polyhedra
@@ -60,6 +61,7 @@ dependencies:
   - passagemath-rankwidth
   # - passagemath-qepcad
   - passagemath-repl
+  - passagemath-singular
   - passagemath-sirocco
   - passagemath-symbolics
   - passagemath-sympow
