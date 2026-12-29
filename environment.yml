@@ -22,7 +22,7 @@ dependencies:
   - python-igraph
   - pyscipopt
   - scipy
-  # - singular
+  - singular  # missing runtime dep of passagemath-singular
   # - jupyter-kernel-singular  # has unsatisfiable dep pysingular
   - passagemath-bliss
   - passagemath-brial
