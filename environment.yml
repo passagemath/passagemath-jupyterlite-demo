@@ -22,7 +22,7 @@ dependencies:
   - python-igraph
   - pyscipopt
   - scipy
-  - singular  # missing runtime dep of passagemath-singular
+  # - singular  # missing runtime dep of passagemath-singular
   # - jupyter-kernel-singular  # has unsatisfiable dep pysingular
   - passagemath-bliss
   - passagemath-brial
@@ -61,7 +61,7 @@ dependencies:
   - passagemath-rankwidth
   # - passagemath-qepcad
   - passagemath-repl
-  - passagemath-singular
+  # - passagemath-singular  # https://github.com/emscripten-forge/recipes/issues/9423
   - passagemath-sirocco
   - passagemath-symbolics
   - passagemath-sympow
