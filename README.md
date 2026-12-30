@@ -163,3 +163,7 @@
 ## [pynormaliz](https://pypi.org/project/pynormaliz/)
 
 [![pynormaliz demo](https://jupyterlite.rtfd.io/en/latest/_static/badge.svg)](http://passagemath.org/passagemath-jupyterlite-demo/notebooks/?path=pynormaliz.ipynb) [![pynormaliz demo](https://img.shields.io/badge/notebook-link-e2d610?logo=jupyter&logoColor=white)](https://notebook.link/github/passagemath/passagemath-jupyterlite-demo/tree/main/notebooks/?path=content%2Fpynormaliz.ipynb)
+
+## Many more examples in the [passagemath online documentation](https://passagemath.org/docs/latest/html/en/reference/index.html)
+
+Click on the **JupyterLite** tab of any code example in the documentation.
